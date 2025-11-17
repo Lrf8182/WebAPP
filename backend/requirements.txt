@@ -1,0 +1,11 @@
+
+asgiref
+Django
+django-cors-headers #cross origin request issues in terminal
+djangorestframework
+djangorestframework-simplejwt  #JWT authentication
+PyJWT
+pytz
+sqlparse
+psycopg2-binary 
+python-dotenv # load python environment variables from .env file
